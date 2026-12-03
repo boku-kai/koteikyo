@@ -1,0 +1,227 @@
+{
+ "id": "w181",
+ "repo": "koteikyo",
+ "repository": "https://github.com/boku-kai/koteikyo",
+ "title": "黄庭経",
+ "writer": "王羲之",
+ "script": "楷書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1192938",
+   "title": "宋拓晋唐小楷",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1192938",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1192938/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1192938/images/007.jpg",
+     "thumb": "ndl/1192938/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000007",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3109,
+      1024,
+      1523,
+      3301
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/011.jpg",
+     "thumb": "ndl/1192938/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000011",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      510,
+      993,
+      1534,
+      3312
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/012-1.jpg",
+     "thumb": "ndl/1192938/thumbs/012-1.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000012",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3093,
+      977,
+      1523,
+      3327
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/012-2.jpg",
+     "thumb": "ndl/1192938/thumbs/012-2.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000012",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      478,
+      1024,
+      1523,
+      3291
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/013-1.jpg",
+     "thumb": "ndl/1192938/thumbs/013-1.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000013",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3052,
+      1003,
+      1513,
+      3307
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/013-2.jpg",
+     "thumb": "ndl/1192938/thumbs/013-2.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000013",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      494,
+      1009,
+      1529,
+      3286
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/014-1.jpg",
+     "thumb": "ndl/1192938/thumbs/014-1.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000014",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3099,
+      1003,
+      1518,
+      3312
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/014-2.jpg",
+     "thumb": "ndl/1192938/thumbs/014-2.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000014",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      478,
+      1019,
+      1523,
+      3291
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/015-1.jpg",
+     "thumb": "ndl/1192938/thumbs/015-1.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000015",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3104,
+      1003,
+      1518,
+      3312
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/015-2.jpg",
+     "thumb": "ndl/1192938/thumbs/015-2.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000015",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      484,
+      1035,
+      1508,
+      3286
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/016-1.jpg",
+     "thumb": "ndl/1192938/thumbs/016-1.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000016",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3093,
+      1014,
+      1508,
+      3307
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/016-2.jpg",
+     "thumb": "ndl/1192938/thumbs/016-2.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000016",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      463,
+      1040,
+      1518,
+      3286
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/017.jpg",
+     "thumb": "ndl/1192938/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000017",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3114,
+      1009,
+      1513,
+      3307
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 1157,
+  "books": [
+   {
+    "book": "宋拓晋唐小楷 黄庭経 (1932 年の複製)",
+    "year": "1932",
+    "source": "https://dl.ndl.go.jp/pid/1192938",
+    "holder": "国立国会図書館",
+    "count": 1157,
+    "scripts": {
+     "楷書": 1157
+    }
+   }
+  ]
+ }
+}
